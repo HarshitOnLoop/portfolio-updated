@@ -1,13 +1,6 @@
 export const projects = [
   {
     name: "Full-Stack Employee Management System",
-    artworkCards: [
-      "Employee Records",
-      "Practical Tools",
-      "Full Stack",
-      "Data Management",
-      "Team Dashboard",
-    ],
     date: "Jan 2026",
     technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
     summary:
@@ -23,13 +16,6 @@ export const projects = [
   },
   {
     name: "Personal Portfolio Website",
-    artworkCards: [
-      "Working Knowledge",
-      "Responsive Design",
-      "Built with React",
-      "Means & Methods",
-      "Portfolio",
-    ],
     date: "Sep 2025",
     technologies: ["React.js", "JavaScript", "HTML5", "CSS3", "Vercel"],
     summary:

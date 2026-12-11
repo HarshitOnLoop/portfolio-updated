@@ -14,10 +14,10 @@
 }
 
 :root[data-theme="dark"] {
-  --bg: #141416;
-  --text-color: #4b4b4b;
-  --text-muted: #000000;
-  --line: #3b3b42;
+  --bg: #111114;
+  --text-color: #f1f1f3;
+  --text-muted: #aaaab2;
+  --line: #3a3a43;
   --hover-bg: rgba(255, 255, 255, 0.08);
 }
 

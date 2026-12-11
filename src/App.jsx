@@ -12,13 +12,18 @@ import Experience from "./Experience/experience";
 import ExperiencePage from "./Experience/Experiencepage/Experiencepage";
 import Projects from "./Projects/projects";
 import ProjectsPage from "./Projects/ProjectsPage/ProjectsPage";
+import Contact from "./Contact";
+import Blog from "./Blog";
+import BlogPage from "./BlogPage";
+import BlogPostPage from "./BlogPostPage";
+import Footer from "./Footer";
 const links = [
   { name: "about", href: "#about" },
   { name: "skills", href: "#skills" },
   { name: "projects", href: "#projects" },
   { name: "experience", href: "#experience" },
   { name: "contact", href: "#contact" },
-  { name: "blog", href: "#blog" },
+  { name: "blog", href: "/blog" },
 ];
 
 /* ---------- Icons ---------- */
@@ -88,6 +93,7 @@ function Navbar() {
   // Highlight the link of the section currently in view
   useEffect(() => {
     const sections = links
+      .filter((link) => link.href.startsWith("#"))
       .map((l) => document.querySelector(l.href))
       .filter(Boolean);
     if (!sections.length) return;
@@ -121,14 +127,21 @@ function Navbar() {
         aria-label="Main"
       >
         {links.map((link) => {
-          const to =
-            location.pathname === "/" ? link.href : `/${link.href}`;
+          const to = link.href.startsWith("#")
+            ? location.pathname === "/"
+              ? link.href
+              : `/${link.href}`
+            : link.href;
+          const isActive =
+            link.href === "/blog"
+              ? location.pathname === "/blog"
+              : active === link.href;
 
           return (
             <Link
               key={link.name}
               to={to}
-              className={`nav-link ${active === link.href ? "active" : ""}`}
+              className={`nav-link ${isActive ? "active" : ""}`}
               onClick={() => {
                 setActive(link.href);
                 setMenuOpen(false);
@@ -228,16 +241,20 @@ export default function App() {
               <Skills />
               <Projects />
               <Experience />
+              <Contact />
+              <Blog />
             </>
           }
         />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/experience" element={<ExperiencePage />} />
         <Route path="/projects" element={<ProjectsPage />} />
+        <Route path="/blog" element={<BlogPage />} />
+        <Route path="/blog/:slug" element={<BlogPostPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
 
-    
+      <Footer />
     </div>
   );
 }

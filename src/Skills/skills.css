@@ -44,7 +44,7 @@
   align-items: center;
   gap: 6px;
   padding: 4px 9px;
-  color: #000;
+  color: var(--text-muted);
   font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 11px;
   line-height: 18px;

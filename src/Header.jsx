@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Lanyard from "./Lanyard";
+import lanyardPortrait from "./assets/lanyard-portrait.webp";
 import "./Header.css";
 
 /* ---------- Your content: edit these ---------- */
@@ -128,7 +129,7 @@ export default function Header() {
       <div className="profile-hero">
         <div className="lanyard-slot">
           <Lanyard
-            frontImage={" "}
+            frontImage={lanyardPortrait}
             backImage="/card-back.png"
             strapImage="/band.png"
             imageFit="cover"

@@ -773,7 +773,7 @@ const Lanyard = ({
     renderer.setClearColor(0x000000, 0);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.NeutralToneMapping;
-    renderer.toneMappingExposure = 1;
+    renderer.toneMappingExposure = 1.15;
     const canvas = renderer.domElement;
     canvas.className = 'lanyard-canvas';
     canvas.setAttribute('aria-hidden', 'true');
@@ -784,11 +784,12 @@ const Lanyard = ({
     const environment = buildEnvironment(renderer);
     scene.environment = environment.texture;
     const camera = new THREE.PerspectiveCamera(FOV, 1, 0.1, 200);
-    const keyLight = new THREE.DirectionalLight(0xffffff, 1.6);
+    const keyLight = new THREE.DirectionalLight(0xffffff, 2.15);
     keyLight.position.set(-2.5, 4, 6);
-    const fillLight = new THREE.DirectionalLight(0xffffff, 0.35);
+    const fillLight = new THREE.DirectionalLight(0xffffff, 0.75);
     fillLight.position.set(3, -1, 4);
-    scene.add(keyLight, fillLight);
+    const ambientLight = new THREE.HemisphereLight(0xffffff, 0x56515f, 0.5);
+    scene.add(keyLight, fillLight, ambientLight);
 
     const imageCache = new Map();
     const images = { front: null, back: null, strap: null };

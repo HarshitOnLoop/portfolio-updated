@@ -1,11 +1,9 @@
 import "./experience.css";
 import { Link } from "react-router-dom";
-import frontendIcon from "../assets/frontend.png";
 
 export default function Experience() {
   const experienceData = [
     {
-      icon: frontendIcon,
       company: "Tech Arch Software",
       position: "Frontend Developer Intern",
       duration: "October 2026 - Present",
@@ -33,9 +31,8 @@ export default function Experience() {
             >
               <div className="experience-item-header">
                 <div className="experience-item-company">
-                  <img className="experience-icon" src={exp.icon} alt="" />
                   <div className="section-left">
-                                        <p className="section-left-subtext">{exp.position}</p>
+                    <p className="section-left-subtext">{exp.position}</p>
                     <p className="section-left-text">{exp.company}</p>
                   </div>
                 </div>

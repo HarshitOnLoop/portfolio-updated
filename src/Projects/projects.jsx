@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { projects } from "./projectsData";
-import ProjectArtwork from "./ProjectArtwork";
 import "./projects.css";
 
 function GithubIcon() {
@@ -45,7 +44,6 @@ export default function Projects() {
         <div className="projects-grid">
           {projects.map((project) => (
             <article className="project-card" key={project.name}>
-              <ProjectArtwork project={project} />
               <div className="project-card-content">
                 <header className="project-card-heading">
                   <h3>{project.name}</h3>

@@ -1,0 +1,42 @@
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 32px 32px;
+}
+
+.contact-content p {
+  max-width: 520px;
+  margin: 0;
+  color: var(--text-color);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.contact-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-color);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 13px;
+  text-decoration-color: var(--line);
+  text-underline-offset: 4px;
+}
+
+.contact-email:hover {
+  text-decoration-color: var(--text-color);
+}
+
+.contact-email:focus-visible {
+  outline: 2px solid #0969da;
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .contact-content {
+    padding: 16px 16px 28px;
+  }
+}

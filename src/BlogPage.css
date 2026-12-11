@@ -1,0 +1,170 @@
+.blog-page-heading {
+  padding: 28px 32px 32px;
+}
+
+.blog-page-back {
+  margin-bottom: 16px;
+}
+
+.blog-page-kicker,
+.blog-page-post-heading {
+  margin: 0;
+  color: var(--text-muted);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 10px;
+  line-height: 18px;
+  letter-spacing: 0.05em;
+}
+
+.blog-page-title {
+  max-width: 620px;
+  margin: 10px 0 0;
+  font-family: var(--font-logo);
+  font-size: clamp(40px, 8vw, 56px);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.blog-page-lead {
+  max-width: 560px;
+  margin: 14px 0 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.blog-page-list {
+  padding: 0 32px 24px;
+}
+
+.blog-page-item {
+  padding: 20px 0;
+  border-bottom: 1px dotted var(--line);
+}
+
+.blog-page-item:last-child {
+  border-bottom: 0;
+}
+
+.blog-page-item-link {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  margin-top: 8px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.blog-page-image {
+  display: grid;
+  width: 104px;
+  height: 104px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background:
+    radial-gradient(circle at 50% 40%, rgba(114, 94, 168, 0.18), transparent 70%),
+    var(--hover-bg);
+}
+
+.blog-page-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.blog-page-image-reusable-react-components img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.blog-page-image-full-stack-project-lessons img {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+}
+
+.blog-page-copy h2 {
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--font-logo);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 29px;
+}
+
+.blog-page-summary {
+  margin: 6px 0 10px;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.blog-page-read-link {
+  color: var(--text-color);
+  font-size: 11px;
+}
+
+.blog-page-item-link:hover .blog-page-read-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.blog-page-item-link:focus-visible {
+  outline: 2px solid #0969da;
+  outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  .blog-page-heading {
+    padding: 24px 16px 26px;
+  }
+
+  .blog-page-title {
+    font-size: clamp(36px, 10vw, 46px);
+  }
+
+  .blog-page-lead {
+    font-size: 13px;
+    line-height: 22px;
+  }
+
+  .blog-page-list {
+    padding: 0 16px 16px;
+  }
+
+  .blog-page-item {
+    padding: 16px 0;
+  }
+
+  .blog-page-item-link {
+    grid-template-columns: 68px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .blog-page-image {
+    width: 68px;
+    height: 68px;
+  }
+
+  .blog-page-image-reusable-react-components img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .blog-page-image-full-stack-project-lessons img {
+    width: 56px;
+    height: 56px;
+  }
+
+  .blog-page-copy h2 {
+    font-size: 21px;
+    line-height: 26px;
+  }
+}

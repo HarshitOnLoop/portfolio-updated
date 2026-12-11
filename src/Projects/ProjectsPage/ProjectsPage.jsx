@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { projects } from "../projectsData";
-import ProjectArtwork from "../ProjectArtwork";
 import "./ProjectsPage.css";
 
 export default function ProjectsPage() {
@@ -49,10 +48,6 @@ export default function ProjectsPage() {
             </div>
 
             <h2>{project.name}</h2>
-            <ProjectArtwork
-              project={project}
-              className="projects-page-artwork"
-            />
 
             <ul
               className="project-tech-list"
